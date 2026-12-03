@@ -1,0 +1,11 @@
+AARTI BISHT — FINAL GITHUB BRAND PALETTE
+Warm Ivory       #FFF8EF
+Muted Gold       #C49A5A
+Rich Highlight   #D6A65D
+Deep Navy        #243247
+Soft Beige       #E8D7BE
+Warm Brown       #806344
+
+Files:
+- README.md
+- assets/profile-banner.png
